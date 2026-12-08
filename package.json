@@ -5,7 +5,8 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "test": "exit 0",
+    "test": "node --test test/*.test.js",
+    "test:ci": "npm test",
     "smoke": "node scripts/smoke-test.js"
   },
   "repository": {
